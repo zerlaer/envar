@@ -1,0 +1,10 @@
+go:
+  gopath: "D:\Code\Go"
+  goproxy: "https://goproxy.cn,direct"
+  go111module: "on"
+
+python:
+  pip_mirror: "https://pypi.tuna.tsinghua.edu.cn/simple"
+
+node:
+  npm_mirror: "https://registry.npmmirror.com"
